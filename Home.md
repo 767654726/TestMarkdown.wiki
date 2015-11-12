@@ -1,5 +1,4 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|编号|名称|数量|
+|:--------:|--------|----|
+| 1 | 笔记本 | 10 |
+| 2 | 鼠标 | 10 |
